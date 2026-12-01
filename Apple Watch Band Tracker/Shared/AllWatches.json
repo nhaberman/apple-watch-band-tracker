@@ -131,6 +131,14 @@
             "material": "Titanium",
             "finish": "Natural",
             "size": 49
+        },
+        {
+            "watchID": "550E8400-E29B-41D4-A716-446655440000",
+            "model": "Series",
+            "series": 12,
+            "material": "Ceramic",
+            "finish": "Pearl White",
+            "size": 46
         }
     ]
 }
