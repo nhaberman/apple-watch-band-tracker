@@ -86,6 +86,8 @@ public enum WatchCaseFinish: String, CaseIterable, Identifiable, Codable {
     case starlight = "Starlight"
     case midnight = "Midnight"
     case jetBlack = "Jet Black"
+    case darkBronze = "Dark Bronze"
+    case lightGold = "Light Gold"
     
     // stainless steel finishes
     case spaceBlack = "Space Black" // also titanium
@@ -94,13 +96,16 @@ public enum WatchCaseFinish: String, CaseIterable, Identifiable, Codable {
     // titanium finishes
     case natural = "Natural"
     case slate = "Slate"
-    case black = "Black"
+    case black = "Black" // also aluminum
+    case radiantGold = "Radiant Gold"
     
     // edition finishes
     case yellowGoldEdition = "Yellow"
     case roseGoldEdition = "Rose"
     case whiteCeramic = "White"
     case grayCeramic = "Gray"
+    case pearlWhite = "Pearl White"
+    case nightBlue = "Night Blue"
 }
 
 public enum BandSortOrder: String, Identifiable, CaseIterable {
