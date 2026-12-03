@@ -126,6 +126,15 @@ class WatchRepository {
         Watch(model: .series, series: 11, material: .stainlessSteel, finish: .gold, size: 46),
         Watch(model: .ultra, series: 3, material: .titanium, finish: .natural, size: 49),
         Watch(model: .ultra, series: 3, material: .titanium, finish: .black, size: 49),
+        Watch(model: .series, series: 12, material: .aluminum, finish: .darkBronze, size: 42),
+        Watch(model: .series, series: 12, material: .aluminum, finish: .lightGold, size: 46),
+        Watch(model: .series, series: 12, material: .aluminum, finish: .black, size: 46),
+        Watch(model: .series, series: 12, material: .titanium, finish: .radiantGold, size: 42),
+        Watch(model: .series, series: 12, material: .ceramic, finish: .pearlWhite, size: 46),
+        Watch(model: .series, series: 12, material: .ceramic, finish: .nightBlue, size: 42),
+        Watch(model: .series, series: 12, material: .titanium, finish: .radiantGold, size: 46, edition: "Hermes"),
+        Watch(model: .ultra, series: 4, material: .titanium, finish: .natural, size: 49),
+        Watch(model: .ultra, series: 4, material: .titanium, finish: .black, size: 49),
     ]
 }
 
